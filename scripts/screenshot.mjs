@@ -38,9 +38,11 @@ async function capturePopupApp(browser) {
 async function writeHeader(browser) {
   const popupPng = await capturePopupApp(browser);
   const iconSvg = await readFile(path.join(root, "icons", "icon.svg"), "utf8");
+  // Render the 1280x400 layout at 2x so the README header stays crisp on
+  // retina and high-DPI displays.
   const page = await browser.newPage({
     viewport: { width: 1280, height: 400 },
-    deviceScaleFactor: 1
+    deviceScaleFactor: 2
   });
   try {
     const dataUrl = "data:image/png;base64," + popupPng.toString("base64");

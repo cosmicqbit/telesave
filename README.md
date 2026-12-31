@@ -1,8 +1,12 @@
 # TeleSave
 
+[![Star TeleSave](https://img.shields.io/github/stars/cosmicqbit/telesave?style=for-the-badge&logo=github&label=Star%20TeleSave&color=1f883d)](https://github.com/cosmicqbit/telesave)
+
 ![TeleSave](docs/header.png)
 
 TeleSave is a free, open source Chrome extension (Manifest V3) for saving photos, videos, and restricted media from Telegram Web. It saves the original bytes, including media you can view in Telegram's media viewer but cannot normally download.
+
+If TeleSave is useful to you, please **[star the repo](https://github.com/cosmicqbit/telesave)**. It helps others find it.
 
 ## Features
 
@@ -73,6 +77,10 @@ npm run screenshot
 Runtime code has no dependencies and no build step. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design and [docs/screenshot-popup.png](docs/screenshot-popup.png) or [docs/screenshot-downloads.png](docs/screenshot-downloads.png) for larger screenshots.
 
 Open `popup/popup.html?preview=1` to view the popup without loading the extension. The preview shim is development only and stays inert inside the extension.
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=cosmicqbit/telesave&type=Date)](https://star-history.com/#cosmicqbit/telesave&Date)
 
 ## License
 
