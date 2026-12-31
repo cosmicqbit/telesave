@@ -80,7 +80,7 @@ Open `popup/popup.html?preview=1` to view the popup without loading the extensio
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=cosmicqbit/telesave&type=Date)](https://star-history.com/#cosmicqbit/telesave&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=cosmicqbit/telesave&type=Date&v=2)](https://star-history.com/#cosmicqbit/telesave&Date)
 
 ## License
 
